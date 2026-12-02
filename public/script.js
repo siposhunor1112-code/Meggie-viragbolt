@@ -6,7 +6,7 @@
 
 const SHOP = {
   // Ha phone/email null, a weboldal nem mutatja.
-  phone: "+36 1 211 4035",
+  phone: "+36 70 886 2584",
   email: null,            // pl. "hello@meggieviragbolt.hu"
   address: "1085 Budapest, Blaha Lujza tér 1–3. (metró aluljáró)",
   // Közösségi oldalak: a teljes profil-link, vagy null, ha (még) nincs. Csak a kitöltöttek jelennek meg.
